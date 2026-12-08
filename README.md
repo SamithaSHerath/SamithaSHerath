@@ -1,6 +1,6 @@
 <div align="center">
 <img src="assets/nova-v3/intro.svg" width="100%" alt="Samitha Sandeepani | NIBM IT student | Aspiring Software Engineer | About me" />
-<img src="assets/nova-v3/terminal.svg" width="100%" alt="Developer terminal: education, focus, approach and goal" />
+<img src="assets/nova-v3/terminal-sync-v33.svg" width="100%" alt="Developer terminal: education, focus, approach and goal" />
 <img src="assets/nova-v3/stack.svg" width="100%" alt="Technical toolkit: C#, Python, Java, C, SQL, JavaScript, HTML, CSS, React, PHP" />
 <br />
 <img src="assets/icons/icon-csharp.png" width="36" height="36" alt="C#" /> <img src="assets/icons/icon-python.png" width="36" height="36" alt="Python" /> <img src="assets/icons/icon-java.png" width="36" height="36" alt="Java" /> <img src="assets/icons/icon-c.png" width="36" height="36" alt="C" /> <img src="assets/icons/icon-javascript.png" width="36" height="36" alt="JavaScript" /> <img src="assets/icons/icon-html.png" width="36" height="36" alt="HTML" /> <img src="assets/icons/icon-css.png" width="36" height="36" alt="CSS" /> <img src="assets/icons/icon-react.png" width="36" height="36" alt="React" /> <img src="assets/icons/icon-sql.png" width="36" height="36" alt="SQL" /> <img src="assets/icons/icon-php.svg" width="36" height="36" alt="PHP" />
