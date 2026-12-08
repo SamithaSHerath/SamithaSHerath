@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="273" viewBox="0 0 1000 273" role="img" aria-label="Animated developer terminal"><title>Animated developer terminal</title>
+<defs>
+  <linearGradient id="panel" x1="0" y1="1" x2="1" y2="0">
+    <stop stop-color="#0b1526"/><stop offset="1" stop-color="#14233b"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r=".7" fill="#466081"/>
+  </pattern>
+  <filter id="glowBlue" x="-20%" y="-50%" width="140%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowSoft" x="-20%" y="-50%" width="140%" height="200%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif">
+  <g transform="translate(0 5)">
+    <rect x="1" y="1" width="998" height="258" rx="21" fill="url(#panel)" stroke="#3b5274" stroke-width="1.7"/>
+    <rect x="2" y="2" width="996" height="256" rx="20" fill="url(#dots)" opacity=".27"/>
+    <circle cx="30" cy="26" r="4" fill="#ffa9d2"/>
+    <text x="43" y="31" font-size="12" fill="#b6c7df" font-weight="400" text-anchor="start" font-family="monospace">SS / SOFTWARE ENGINEERING</text>
+    <text x="975" y="31" font-size="12" fill="#b6c7df" font-weight="400" text-anchor="end" font-family="monospace">03 / TERMINAL</text>
+    <path d="M25 44L975 44" fill="none" stroke="#283b58" stroke-width="1"/>
+    <path d="M25 44L105 44" fill="none" stroke="#ffa9d2" stroke-width="2"/>
+    <rect x="25" y="55" width="950" height="187" rx="12" fill="#081322" stroke="#3b5274" stroke-width="1.4"/>
+    <circle cx="45" cy="72" r="5" fill="#ffa9d2"/>
+    <circle cx="63" cy="72" r="5" fill="#f2c4a5"/>
+    <circle cx="81" cy="72" r="5" fill="#c7b7ff"/>
+    <text x="500" y="77" font-size="13" fill="#b6c7df" font-weight="400" text-anchor="middle" font-family="monospace">samitha@dev ~ profile</text>
+    <path d="M25 88L975 88" fill="none" stroke="#283b58" stroke-width="1"/>
+
+    <text x="44" y="114" font-size="16" fill="#83d0ff" font-weight="400" text-anchor="start" font-family="monospace">$</text>
+    <clipPath id="cmdClip"><rect x="65" y="98" width="0" height="23"><animate attributeName="width" values="0;0;145;145;0;0" keyTimes="0;0.04;0.24;0.82;0.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#cmdClip)"><text x="65" y="114" font-size="16" fill="#eef4ff" font-weight="400" text-anchor="start" font-family="monospace">cat profile.txt</text></g>
+    <rect x="65" y="100" width="5" height="16" rx="1.5" fill="#ffa9d2">
+      <animate attributeName="x" values="65;65;210;210;65;65" keyTimes="0;0.04;0.24;0.82;0.96;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;1;1;1" keyTimes="0;0.24;0.25;0.82;0.83;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="44" y="143" font-size="15" fill="#c7b7ff" font-weight="400" text-anchor="start" font-family="monospace">education</text>
+    <text x="182" y="143" font-size="15" fill="#b6c7df" font-weight="400" text-anchor="start" font-family="monospace">:</text>
+    <clipPath id="eduClip"><rect x="202" y="126" width="0" height="24"><animate attributeName="width" values="0;0;230;230;0;0" keyTimes="0;0.08;0.22;0.82;0.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#eduClip)"><text x="202" y="143" font-size="16" fill="#eef4ff" filter="url(#glowSoft)" font-weight="400" text-anchor="start" font-family="monospace">IT Student at NIBM, Sri Lanka<animate attributeName="fill" values="#eef4ff;#ffffff;#83d0ff;#ffffff;#eef4ff" dur="2.2s" begin="0.7s" repeatCount="indefinite"/></text></g>
+
+    <text x="44" y="169" font-size="15" fill="#c7b7ff" font-weight="400" text-anchor="start" font-family="monospace">focus</text>
+    <text x="182" y="169" font-size="15" fill="#b6c7df" font-weight="400" text-anchor="start" font-family="monospace">:</text>
+    <clipPath id="focusClip"><rect x="202" y="152" width="0" height="24"><animate attributeName="width" values="0;0;420;420;0;0" keyTimes="0;0.16;0.34;0.82;0.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#focusClip)"><text x="202" y="169" font-size="16" fill="#eef4ff" filter="url(#glowSoft)" font-weight="400" text-anchor="start" font-family="monospace">Software Engineering &amp; Full-Stack Development<animate attributeName="fill" values="#eef4ff;#ffffff;#ffa9d2;#ffffff;#eef4ff" dur="2.2s" begin="1.4s" repeatCount="indefinite"/></text></g>
+
+    <text x="44" y="195" font-size="15" fill="#c7b7ff" font-weight="400" text-anchor="start" font-family="monospace">approach</text>
+    <text x="182" y="195" font-size="15" fill="#b6c7df" font-weight="400" text-anchor="start" font-family="monospace">:</text>
+    <clipPath id="approachClip"><rect x="202" y="178" width="0" height="24"><animate attributeName="width" values="0;0;370;370;0;0" keyTimes="0;0.28;0.50;0.82;0.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#approachClip)"><text x="202" y="195" font-size="16" fill="#eef4ff" filter="url(#glowSoft)" font-weight="400" text-anchor="start" font-family="monospace">Build practical software. Learn continuously.<animate attributeName="fill" values="#eef4ff;#ffffff;#83d0ff;#ffffff;#eef4ff" dur="2.2s" begin="2.3s" repeatCount="indefinite"/></text></g>
+
+    <text x="44" y="221" font-size="15" fill="#c7b7ff" font-weight="400" text-anchor="start" font-family="monospace">goal</text>
+    <text x="182" y="221" font-size="15" fill="#b6c7df" font-weight="400" text-anchor="start" font-family="monospace">:</text>
+    <clipPath id="goalClip"><rect x="202" y="204" width="0" height="24"><animate attributeName="width" values="0;0;350;350;0;0" keyTimes="0;0.42;0.62;0.82;0.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#goalClip)"><text x="202" y="221" font-size="16" fill="#eef4ff" filter="url(#glowSoft)" font-weight="400" text-anchor="start" font-family="monospace">Create reliable, maintainable applications.<animate attributeName="fill" values="#eef4ff;#ffffff;#ffa9d2;#ffffff;#eef4ff" dur="2.2s" begin="3.2s" repeatCount="indefinite"/></text></g>
+
+    <path d="M25 248L975 248" fill="none" stroke="#283b58" stroke-width="1"/>
+    <g>
+      <path d="M0 0h40" stroke="#ffa9d2" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="40" cy="0" r="2.5" fill="#ffa9d2"/>
+      <animateTransform attributeName="transform" type="translate" values="25 248;935 248;25 248" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" keyTimes="0;.5;1"/>
+    </g>
+  </g>
+</g>
+</svg>
