@@ -1,0 +1,55 @@
+name: Update profile activity
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - 'scripts/update_stats.py'
+      - 'README.md'
+      - 'assets/nova-v3/**'
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nova-profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate GitHub statistics
+        id: stats
+        continue-on-error: true
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
+      - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/snake.svg?color_snake=#9766b9&color_dots=#e5edf7,#bddaf4,#86bceb,#ab9ce5,#886bc0
+            assets/snake-dark.svg?color_snake=#ffa9d2&color_dots=#24364f,#42628c,#6798c9,#91c8f4,#c7b7ff
+      - name: Publish generated assets
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/stats.svg assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh profile activity'
+          git pull --rebase
+          git push
+      - name: Report failed generators
+        if: ${{ !cancelled() && (steps.stats.outcome == 'failure' || steps.snake.outcome == 'failure') }}
+        run: |
+          echo 'One generator failed. See its step log; any successful assets were published.'
+          exit 1
